@@ -1,6 +1,6 @@
 # OscarMunozLopez
 
-# Hi, I'm Oscar 👋
+# Hi, I'm Oscar 
 
 Computer Engineering Student | Cybersecurity & Systems
 
@@ -9,7 +9,7 @@ Computer Engineering Student | Cybersecurity & Systems
 - 🎓 Bachelor's in Computer Engineering at UOC (Barcelona)
 - 🔐 Cybersecurity Diploma at CICCC (Vancouver, Canada)
 - 🌍 Lived and studied in Spain, Australia, and Canada
-- 📍 Relocating to Galway, Ireland
+- 📍 Relocating to Cork, Ireland
 - 🎯 Looking for SOC Analyst & Systems roles in Ireland
 
 ## Skills & Tools
